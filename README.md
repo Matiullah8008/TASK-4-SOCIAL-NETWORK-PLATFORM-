@@ -1,4 +1,6 @@
 # Social Network Platform
+> **TASK 4: SOCIAL NETWORK PLATFORM**  
+> Developed for the **ARCH TECHNOLOGIES** Internship.
 
 A full-featured, real-time social networking application built with Next.js 14, Node.js, Express, Socket.IO, Prisma, and SQLite. Featuring a stunning **dark glassmorphism** UI.
 
